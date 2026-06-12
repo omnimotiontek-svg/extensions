@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Save to Google Drive</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 60px auto; padding: 0 24px; color: #1a1a1a; line-height: 1.7; }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 6px; }
+    h2 { font-size: 18px; font-weight: 600; margin-top: 36px; }
+    p, li { font-size: 15px; color: #333; }
+    ul { padding-left: 20px; }
+    .meta { color: #777; font-size: 13px; margin-bottom: 36px; }
+    a { color: #1a73e8; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Save to Google Drive Chrome Extension &nbsp;·&nbsp; Last updated: June 2026</p>
+
+  <h2>What this extension does</h2>
+  <p>Save to Google Drive lets you right-click any image in Chrome and save it directly to your Google Drive account.</p>
+
+  <h2>Data we collect</h2>
+  <p>We collect and store <strong>nothing</strong>. Specifically:</p>
+  <ul>
+    <li>We do not collect, transmit, or store any personal information.</li>
+    <li>We do not track your browsing history or the websites you visit.</li>
+    <li>We do not log which images you save or when.</li>
+    <li>The only data stored locally is your chosen Drive folder ID (saved in <code>chrome.storage.sync</code>), which never leaves your device except to sync across your own Chrome profile.</li>
+  </ul>
+
+  <h2>Google account access</h2>
+  <p>The extension requests access to your Google Drive (<code>drive</code> scope) solely to:</p>
+  <ul>
+    <li>List your Google Drive folders so you can choose a save destination.</li>
+    <li>Upload image files you explicitly right-click and choose to save.</li>
+  </ul>
+  <p>Authentication is handled entirely by Google via the Chrome Identity API. We never see or store your Google password or account credentials.</p>
+
+  <h2>Third-party services</h2>
+  <p>Images you save are uploaded directly from your browser to the Google Drive API (<code>googleapis.com</code>). No data passes through any third-party server operated by us — there is no backend.</p>
+
+  <h2>Permissions explained</h2>
+  <ul>
+    <li><strong>contextMenus</strong> — to add the right-click "Save image" menu item.</li>
+    <li><strong>identity</strong> — to authenticate with your Google account.</li>
+    <li><strong>storage</strong> — to remember your chosen Drive folder across sessions.</li>
+    <li><strong>notifications</strong> — to show a confirmation when an image is saved.</li>
+    <li><strong>host_permissions (&lt;all_urls&gt;)</strong> — to fetch images from any website you choose to save from.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions? Open an issue on the project's GitHub repository or contact us at the email listed on the Chrome Web Store listing.</p>
+</body>
+</html>
